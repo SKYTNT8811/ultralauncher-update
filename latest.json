@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  19,
-    "versionName":  "3.16",
-    "apkUrl":  "UltraLauncher-3.16.apk",
-    "sha256":  "1063eadb6278fdd4c004828f74a483c7c4003ea696421b403c0c98d52749517c",
-    "notes":  "날씨 위젯 안내 문구·아이콘 정리"
+    "versionCode":  20,
+    "versionName":  "3.17",
+    "apkUrl":  "UltraLauncher-3.17.apk",
+    "sha256":  "e91fe753e44b2a7ac5b957a8fb8efdf087676145d6c0e401921a2a00581f0cce",
+    "notes":  "접근성·알림 접근 버튼이 울트라 런처 항목을 바로 엶"
 }
