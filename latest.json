@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  16,
-    "versionName":  "3.13",
-    "apkUrl":  "UltraLauncher-3.13.apk",
-    "sha256":  "a488a867c828ac3e5e2824b8454b9eb7d36b3c4e417f53fdbf382ba29e633dd2",
-    "notes":  "사이드바 버튼·속도 위젯 가운데 정렬"
+    "versionCode":  17,
+    "versionName":  "3.14",
+    "apkUrl":  "UltraLauncher-3.14.apk",
+    "sha256":  "786d04c0f13b302d46ca10718b7e59e953f7a732362833cbfb29ed3da0ec8e9f",
+    "notes":  "날씨 지역 검색 수정(한국 지명), 밝은 테마 상단바·설정 배경 수정, 분할 안내 개선"
 }
