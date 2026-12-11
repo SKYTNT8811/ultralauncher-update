@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  18,
-    "versionName":  "3.15",
-    "apkUrl":  "UltraLauncher-3.15.apk",
-    "sha256":  "e1b5e673bfe8821a2c7bc5d0dd6495692cba4ad8b9c5c528483ce71801c2de43",
-    "notes":  "날씨 지역을 지우면 예전 지역 날씨도 함께 지움"
+    "versionCode":  19,
+    "versionName":  "3.16",
+    "apkUrl":  "UltraLauncher-3.16.apk",
+    "sha256":  "1063eadb6278fdd4c004828f74a483c7c4003ea696421b403c0c98d52749517c",
+    "notes":  "날씨 위젯 안내 문구·아이콘 정리"
 }
