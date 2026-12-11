@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  17,
-    "versionName":  "3.14",
-    "apkUrl":  "UltraLauncher-3.14.apk",
-    "sha256":  "786d04c0f13b302d46ca10718b7e59e953f7a732362833cbfb29ed3da0ec8e9f",
-    "notes":  "날씨 지역 검색 수정(한국 지명), 밝은 테마 상단바·설정 배경 수정, 분할 안내 개선"
+    "versionCode":  18,
+    "versionName":  "3.15",
+    "apkUrl":  "UltraLauncher-3.15.apk",
+    "sha256":  "e1b5e673bfe8821a2c7bc5d0dd6495692cba4ad8b9c5c528483ce71801c2de43",
+    "notes":  "날씨 지역을 지우면 예전 지역 날씨도 함께 지움"
 }
