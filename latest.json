@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  23,
-    "versionName":  "3.20",
-    "apkUrl":  "UltraLauncher-3.20.apk",
-    "sha256":  "168ea91f127041cbbad7dadc51416fdd198de9dd817e9a6279c3f6d7db742865",
-    "notes":  "오래된 GPS 속도 무시, 플로팅 볼 기본 위치 오른쪽"
+    "versionCode":  24,
+    "versionName":  "3.21",
+    "apkUrl":  "UltraLauncher-3.21.apk",
+    "sha256":  "ae32f6c57403f43168e4ed157040743fe0c9d5404c4edd7fbde7aba8355b3b99",
+    "notes":  "3.21: 시스템 진단 화면(펌웨어 제한·USB/ADB 속성·창 관련 구성 요소), 자유 창 시험 버튼"
 }
