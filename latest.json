@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  22,
-    "versionName":  "3.19",
-    "apkUrl":  "UltraLauncher-3.19.apk",
-    "sha256":  "94e4be6132c355e018a2794edeeeb8fde2c706bac885af08d196a3ce99a84527",
-    "notes":  "접근성 없이도 플로팅 볼·미니 플레이어(다른 앱 위에 표시), 이퀄라이저 적용"
+    "versionCode":  23,
+    "versionName":  "3.20",
+    "apkUrl":  "UltraLauncher-3.20.apk",
+    "sha256":  "168ea91f127041cbbad7dadc51416fdd198de9dd817e9a6279c3f6d7db742865",
+    "notes":  "오래된 GPS 속도 무시, 플로팅 볼 기본 위치 오른쪽"
 }
