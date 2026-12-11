@@ -1,8 +1,8 @@
 {
-  "package": "com.my.ultralauncher",
-  "versionCode": 12,
-  "versionName": "3.9",
-  "apkUrl": "UltraLauncher-3.9.apk",
-  "sha256": "0afb0d79d00d172af810f30b83dfa926537936d6d0cbe7db87abbc60dcbf0497",
-  "notes": "자동 업데이트(GitHub), 오류 안내에 기능 이름 표시"
+    "package":  "com.my.ultralauncher",
+    "versionCode":  13,
+    "versionName":  "3.10",
+    "apkUrl":  "UltraLauncher-3.10.apk",
+    "sha256":  "b96cad87c2acb7372cb8720ce7754bbe721e68c016966f866263e3cb28cfe815",
+    "notes":  "앱 목록·아이콘 오류 수정 (카링킷 아이콘 테마 SecurityException)"
 }
