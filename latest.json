@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  15,
-    "versionName":  "3.12",
-    "apkUrl":  "UltraLauncher-3.12.apk",
-    "sha256":  "6efa867db612f4d7500e74cdfce104dcbe64d1fb541cbe86454b7bbce30cbd3b",
-    "notes":  "새 버전이 올라오면 약 1분 안에 감지 (GitHub API 사용)"
+    "versionCode":  16,
+    "versionName":  "3.13",
+    "apkUrl":  "UltraLauncher-3.13.apk",
+    "sha256":  "a488a867c828ac3e5e2824b8454b9eb7d36b3c4e417f53fdbf382ba29e633dd2",
+    "notes":  "사이드바 버튼·속도 위젯 가운데 정렬"
 }
