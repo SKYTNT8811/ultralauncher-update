@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  21,
-    "versionName":  "3.18",
-    "apkUrl":  "UltraLauncher-3.18.apk",
-    "sha256":  "77fb4645844f4d01572a26c06e146c20656ff321b041c550956e8e51ab15702e",
-    "notes":  "GPS 끊기면 속도 \u0027--\u0027 표시, 접근성 등록 상태 표시"
+    "versionCode":  22,
+    "versionName":  "3.19",
+    "apkUrl":  "UltraLauncher-3.19.apk",
+    "sha256":  "94e4be6132c355e018a2794edeeeb8fde2c706bac885af08d196a3ce99a84527",
+    "notes":  "접근성 없이도 플로팅 볼·미니 플레이어(다른 앱 위에 표시), 이퀄라이저 적용"
 }
