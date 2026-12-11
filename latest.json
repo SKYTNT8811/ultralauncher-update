@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  25,
-    "versionName":  "3.22",
-    "apkUrl":  "UltraLauncher-3.22.apk",
-    "sha256":  "bbd83c9aec10aa77868e047b615a59b3463eaae9bb9cdc009e13d1c516a76527",
-    "notes":  "3.22: 숨은 화면 열기 목록(카링킷 개발자 설정·분할, 안드로이드 개발자 옵션·접근성)"
+    "versionCode":  26,
+    "versionName":  "3.23",
+    "apkUrl":  "UltraLauncher-3.23.apk",
+    "sha256":  "c5b4e3ca761985372029b217ad12bd77f5099a63285f5f48cc5dc15da4367203",
+    "notes":  "3.23: 음악 위젯이 지정한 음악 앱을 항상 우선(텔레그램 등 다른 세션 대신). 길게 눌러 음악 앱 선택, 설정에 지정 해제 추가"
 }
