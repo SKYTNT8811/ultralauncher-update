@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  35,
-    "versionName":  "3.32",
-    "apkUrl":  "UltraLauncher-3.32.apk",
-    "sha256":  "a4f8c2fcfe569dd9f4b70ee651b5d892dc9af6da78d461053736f88220e83751",
-    "notes":  "자가치유(접근성 자동 재활성화) + 앱 서랍 검색 + 박스런처 열기 버튼 + 검색창 키보드 개선"
+    "versionCode":  36,
+    "versionName":  "3.33",
+    "apkUrl":  "UltraLauncher-3.33.apk",
+    "sha256":  "63e7fa3707aed4c65125b2229de61862d8d7ba0ce83026a0f59e62f6568b0515",
+    "notes":  "시스템 상태 위젯(네트워크·RAM·온도) 추가 — 설정→홈 위젯에서 켜기"
 }
