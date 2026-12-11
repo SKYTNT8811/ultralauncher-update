@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  14,
-    "versionName":  "3.11",
-    "apkUrl":  "UltraLauncher-3.11.apk",
-    "sha256":  "865071f9df141fcdc44ebaedc04d956d6f233c18ab462ecb1ac0ab050a9606a3",
-    "notes":  "업데이트 확인 결과가 설정 화면에 바로 표시됨"
+    "versionCode":  15,
+    "versionName":  "3.12",
+    "apkUrl":  "UltraLauncher-3.12.apk",
+    "sha256":  "6efa867db612f4d7500e74cdfce104dcbe64d1fb541cbe86454b7bbce30cbd3b",
+    "notes":  "새 버전이 올라오면 약 1분 안에 감지 (GitHub API 사용)"
 }
