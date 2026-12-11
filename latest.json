@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  26,
-    "versionName":  "3.23",
-    "apkUrl":  "UltraLauncher-3.23.apk",
-    "sha256":  "c5b4e3ca761985372029b217ad12bd77f5099a63285f5f48cc5dc15da4367203",
-    "notes":  "3.23: 음악 위젯이 지정한 음악 앱을 항상 우선(텔레그램 등 다른 세션 대신). 길게 눌러 음악 앱 선택, 설정에 지정 해제 추가"
+    "versionCode":  27,
+    "versionName":  "3.24",
+    "apkUrl":  "UltraLauncher-3.24.apk",
+    "sha256":  "1a425f548a30e5fea9892c509f95d4a55ef1137759838cd12dc97a3d20e6fffd",
+    "notes":  "3.24: 음악 위젯에 다음 재생목록(다음 곡) 표시, 핫스팟 켜기/끄기 동작(접근성)·시작 작업·자동화 추가"
 }
