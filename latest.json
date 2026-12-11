@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  27,
-    "versionName":  "3.24",
-    "apkUrl":  "UltraLauncher-3.24.apk",
-    "sha256":  "1a425f548a30e5fea9892c509f95d4a55ef1137759838cd12dc97a3d20e6fffd",
-    "notes":  "3.24: 음악 위젯에 다음 재생목록(다음 곡) 표시, 핫스팟 켜기/끄기 동작(접근성)·시작 작업·자동화 추가"
+    "versionCode":  35,
+    "versionName":  "3.32",
+    "apkUrl":  "UltraLauncher-3.32.apk",
+    "sha256":  "a4f8c2fcfe569dd9f4b70ee651b5d892dc9af6da78d461053736f88220e83751",
+    "notes":  "자가치유(접근성 자동 재활성화) + 앱 서랍 검색 + 박스런처 열기 버튼 + 검색창 키보드 개선"
 }
