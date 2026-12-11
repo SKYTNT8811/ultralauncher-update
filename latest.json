@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  24,
-    "versionName":  "3.21",
-    "apkUrl":  "UltraLauncher-3.21.apk",
-    "sha256":  "ae32f6c57403f43168e4ed157040743fe0c9d5404c4edd7fbde7aba8355b3b99",
-    "notes":  "3.21: 시스템 진단 화면(펌웨어 제한·USB/ADB 속성·창 관련 구성 요소), 자유 창 시험 버튼"
+    "versionCode":  25,
+    "versionName":  "3.22",
+    "apkUrl":  "UltraLauncher-3.22.apk",
+    "sha256":  "bbd83c9aec10aa77868e047b615a59b3463eaae9bb9cdc009e13d1c516a76527",
+    "notes":  "3.22: 숨은 화면 열기 목록(카링킷 개발자 설정·분할, 안드로이드 개발자 옵션·접근성)"
 }
