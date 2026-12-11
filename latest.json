@@ -1,8 +1,8 @@
 {
     "package":  "com.my.ultralauncher",
-    "versionCode":  20,
-    "versionName":  "3.17",
-    "apkUrl":  "UltraLauncher-3.17.apk",
-    "sha256":  "e91fe753e44b2a7ac5b957a8fb8efdf087676145d6c0e401921a2a00581f0cce",
-    "notes":  "접근성·알림 접근 버튼이 울트라 런처 항목을 바로 엶"
+    "versionCode":  21,
+    "versionName":  "3.18",
+    "apkUrl":  "UltraLauncher-3.18.apk",
+    "sha256":  "77fb4645844f4d01572a26c06e146c20656ff321b041c550956e8e51ab15702e",
+    "notes":  "GPS 끊기면 속도 \u0027--\u0027 표시, 접근성 등록 상태 표시"
 }
